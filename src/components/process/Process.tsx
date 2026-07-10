@@ -102,10 +102,10 @@ export default function Process() {
             className="glass relative z-10 -mt-16 ml-4 mr-4 rounded-sm p-6 md:-mt-20 md:ml-8 md:mr-0 md:max-w-sm md:p-8"
           >
             <div className="mb-4 flex items-baseline gap-3">
-              <span ref={numberRef} className="font-serif text-4xl text-[var(--color-accent)]">
+              <span ref={numberRef} className="font-serif text-4xl text-[var(--color-ink)]">
                 01
               </span>
-              <p className="text-[10px] uppercase tracking-[0.2em] text-[var(--color-ink-faint)]">
+              <p className="text-[10px] uppercase tracking-[0.2em] text-[var(--color-ink)]">
                 Property Buyers Experience
               </p>
             </div>

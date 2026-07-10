@@ -129,18 +129,6 @@ export const properties: Property[] = [
     image:
       "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1600&auto=format&fit=crop",
   },
-  {
-    id: "penthouse-puente-romano",
-    name: "Puente Romano Penthouse",
-    location: "Puente Romano, Marbella",
-    price: "€9,750,000",
-    beds: 4,
-    baths: 4,
-    area: "365 m²",
-    category: "Penthouse",
-    image:
-      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop",
-  },
 ];
 
 const additionalFeatured: Property[] = [

@@ -68,7 +68,7 @@ export default function About() {
         <div className="md:col-span-5">
           <div ref={imageWrapRef} className="relative aspect-[4/5] overflow-hidden rounded-sm">
             <img
-              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=1200&auto=format&fit=crop"
+              src="https://klb-homes.com/wp-content/uploads/2025/05/93E1949C-0D3C-4A35-B4ED-80903A6EB7A9.jpg"
               alt="Lucie Balasova, Founder of KLB Homes"
               className="h-full w-full object-cover"
             />
