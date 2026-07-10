@@ -35,7 +35,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section id="hero" className="relative flex min-h-[100svh] w-full flex-col pt-24 md:flex-row md:pt-0">
+    <section id="hero" className="relative flex min-h-[100svh] w-full flex-col pt-24 md:flex-row">
       <div className="relative z-10 flex w-full flex-1 flex-col justify-center px-6 py-12 md:w-[46%] md:px-12 md:py-0">
         <p
           ref={eyebrowRef}
